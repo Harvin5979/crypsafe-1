@@ -228,14 +228,19 @@ const STATIC_PRODUCTS = [
   },
   {
     id: "tangem-ring",
-    name: "Tangem (Ring + 2 Cards)",
-    description: "Wearable crypto security. Your private key on your finger. Introducing the world's first ring-shaped hardware wallet",
-    price: 0,
-    stock: 0,
+    name: "Tangem Ring",
+    description: "Wearable crypto security. Your private key on your finger. The world's first ring-shaped hardware wallet. Available in sizes 8, 9 and 11 - select your size below.",
+    price: 600,
+    stock: 6,
     category: "tangem",
     popular: true,
     image_url: "https://i.imgur.com/mms7jCX.png",
-    features: ["Wearable NFC ring", "Water-resistant", "Premium titanium"]
+    features: ["Wearable NFC ring - tap to your phone to sign", "Water-resistant, premium build", "Available sizes: 8, 9 and 11"],
+    variants: [
+      { id: "tangem-ring-size-8", name: "Tangem Ring - Size 8", sku: "TANGEM-RING-8", price: 600, stock: 2 },
+      { id: "tangem-ring-size-9", name: "Tangem Ring - Size 9", sku: "TANGEM-RING-9", price: 600, stock: 2 },
+      { id: "tangem-ring-size-11", name: "Tangem Ring - Size 11", sku: "TANGEM-RING-11", price: 600, stock: 2 }
+    ]
   },
   // Row 11: Tangem 3-Card Black (LAST PRODUCT)
   {

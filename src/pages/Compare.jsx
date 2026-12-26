@@ -69,11 +69,11 @@ const COMPARE_PRODUCTS = [
   },
   {
     id: "tangem-ring-2-cards",
-    name: "Tangem (Ring + 2 Cards)",
-    price: 250,
-    stock: 8,
+    name: "Tangem Ring",
+    price: 600,
+    stock: 6,
     category: "tangem",
-    features: ["Wearable ring format", "NFC tap technology", "2 backup cards included", "EAL6+ certified chip", "Mobile app control", "Convenient access"]
+    features: ["Wearable ring format", "NFC tap technology", "Sizes 8, 9 and 11", "EAL6+ certified chip", "Mobile app control", "Convenient access"]
   },
   {
     id: "tangem-3-card-classic-black",
